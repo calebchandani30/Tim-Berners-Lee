@@ -1,0 +1,58 @@
+body {
+    text-align:center;
+    margin:0px;
+}
+
+.menu {
+    position:fixed;
+    background-color: white;
+    width:100%;
+    z-index:10;
+    top:0px;
+    margin-top:0px;
+}
+
+.links {
+    display: inline;
+    padding-left: 20px;
+    padding-right: 20px;
+    font-family:cursive;
+}
+
+.links:hover {
+    font-size: 25px;
+    text-decoration: underline;
+}
+
+#welcome {
+    position:relative;
+    background: linear-gradient(lightgreen, mediumseagreen);
+    display: table;
+    z-index: 9;
+    width: 100%;
+    height: 100%;
+    bottom: 0;
+}
+
+.paralax-inner {
+    position: relative;
+    vertical-align: middle;
+    display: table-cell;
+    text-align: center;
+}
+
+.Tim_image {
+    margin-top: 40px;
+    border: 4px solid black;
+    border-radius: 20%;
+}
+
+#name {
+    font-family: Verdana, sans-serif;
+    font-weight: bold;
+    font-size: 35px;
+}
+
+.berners-lee_video {
+    font-weight: bold;
+}
